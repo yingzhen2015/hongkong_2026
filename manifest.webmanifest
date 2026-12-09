@@ -1,0 +1,15 @@
+{
+  "name": "XZ Travel · Hong Kong & Macau 2026",
+  "short_name": "XZ Travel",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f3f5ef",
+  "theme_color": "#173e34",
+  "icons": [
+    {
+      "src": "xz-logo.png",
+      "sizes": "any",
+      "type": "image/png"
+    }
+  ]
+}
